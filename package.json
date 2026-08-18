@@ -1,0 +1,30 @@
+{
+  "name": "event-team-registration-system",
+  "version": "1.0.0",
+  "description": "Event Team Registration System with Excel Data Store & Email Confirmation",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node --watch backend/server.js",
+    "test": "node tests/test_suite.js"
+  },
+  "keywords": [
+    "event-registration",
+    "express",
+    "xlsx",
+    "nodemailer"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.3.1",
+    "helmet": "^7.1.0",
+    "multer": "^2.2.0",
+    "nodemailer": "^6.9.14",
+    "validator": "^13.12.0",
+    "xlsx": "^0.18.5"
+  }
+}
